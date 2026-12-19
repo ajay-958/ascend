@@ -1,10 +1,10 @@
 # Ascend
 
-**Anime-style leveling for Minecraft 1.21.1 (Fabric)**
+**An RPG progression mod for Minecraft 1.21.1: levels, classes, dungeons, bosses and two new dimensions.**
 
 You have been chosen as a Player. Level up from E-Rank to National Level, pick a class and learn its skills, clear Gates that open across the world, survive the Penalty Zone, beat your rival, and fight your way through two new dimensions to the Monarchs and the final calamity.
 
-Ascend is built to feel like an anime, not a grind: you reach about Lv 10 in your first hour and Lv 25 in an evening or two.
+Progression is fast, not grindy: about Lv 10 in your first hour and Lv 25 in an evening or two.
 
 ![Minecraft 1.21.1](https://img.shields.io/badge/Minecraft-1.21.1-green) ![Fabric](https://img.shields.io/badge/loader-Fabric-blue) ![Version](https://img.shields.io/badge/version-2.42.0-purple) ![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
 
@@ -97,7 +97,7 @@ Steps:
 
 ## Building from source
 
-1. Install a **Java 21 JDK**, for example [Temurin 21](https://adoptium.net). Tick "Set JAVA_HOME" during install.
+1. Install a **Java 25 JDK** (or newer), for example [Temurin 25](https://adoptium.net). Tick "Set JAVA_HOME" during install. The build tools need Java 25, but the mod itself still runs on Minecraft's Java 21.
 2. Clone this repo, or download it as a ZIP from the green **Code** button and unzip it.
 3. Open a terminal in the project folder and run:
 
