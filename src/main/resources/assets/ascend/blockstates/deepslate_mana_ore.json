@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ascend:block/deepslate_mana_ore"
+    }
+  }
+}

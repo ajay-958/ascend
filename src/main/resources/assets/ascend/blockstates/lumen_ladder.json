@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ascend:block/lumen_ladder"
+    },
+    "facing=east": {
+      "model": "ascend:block/lumen_ladder",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ascend:block/lumen_ladder",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ascend:block/lumen_ladder",
+      "y": 270
+    }
+  }
+}

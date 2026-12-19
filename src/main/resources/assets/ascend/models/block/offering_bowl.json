@@ -1,0 +1,108 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/flame",
+  "flame": "ascend:block/prop/flame",
+  "gold_trim": "ascend:block/prop/gold_trim",
+  "sandstone": "ascend:block/prop/sandstone"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    6
+   ],
+   "to": [
+    10,
+    5,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sandstone"
+    },
+    "south": {
+     "texture": "#sandstone"
+    },
+    "east": {
+     "texture": "#sandstone"
+    },
+    "west": {
+     "texture": "#sandstone"
+    },
+    "up": {
+     "texture": "#sandstone"
+    },
+    "down": {
+     "texture": "#sandstone"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    5,
+    3
+   ],
+   "to": [
+    13,
+    8,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold_trim"
+    },
+    "south": {
+     "texture": "#gold_trim"
+    },
+    "east": {
+     "texture": "#gold_trim"
+    },
+    "west": {
+     "texture": "#gold_trim"
+    },
+    "up": {
+     "texture": "#gold_trim"
+    },
+    "down": {
+     "texture": "#gold_trim"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    8,
+    4
+   ],
+   "to": [
+    12,
+    9,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#flame"
+    },
+    "south": {
+     "texture": "#flame"
+    },
+    "east": {
+     "texture": "#flame"
+    },
+    "west": {
+     "texture": "#flame"
+    },
+    "up": {
+     "texture": "#flame"
+    },
+    "down": {
+     "texture": "#flame"
+    }
+   }
+  }
+ ]
+}

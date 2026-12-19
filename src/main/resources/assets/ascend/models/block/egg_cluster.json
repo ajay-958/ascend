@@ -1,0 +1,171 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/egg",
+  "egg": "ascend:block/prop/egg",
+  "silk": "ascend:block/prop/silk"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    8,
+    5,
+    8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#egg"
+    },
+    "south": {
+     "texture": "#egg"
+    },
+    "east": {
+     "texture": "#egg"
+    },
+    "west": {
+     "texture": "#egg"
+    },
+    "up": {
+     "texture": "#egg"
+    },
+    "down": {
+     "texture": "#egg"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    0,
+    5
+   ],
+   "to": [
+    13,
+    6,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#egg"
+    },
+    "south": {
+     "texture": "#egg"
+    },
+    "east": {
+     "texture": "#egg"
+    },
+    "west": {
+     "texture": "#egg"
+    },
+    "up": {
+     "texture": "#egg"
+    },
+    "down": {
+     "texture": "#egg"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    0,
+    9
+   ],
+   "to": [
+    10,
+    4,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#egg"
+    },
+    "south": {
+     "texture": "#egg"
+    },
+    "east": {
+     "texture": "#egg"
+    },
+    "west": {
+     "texture": "#egg"
+    },
+    "up": {
+     "texture": "#egg"
+    },
+    "down": {
+     "texture": "#egg"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    4,
+    6
+   ],
+   "to": [
+    10,
+    8,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#egg"
+    },
+    "south": {
+     "texture": "#egg"
+    },
+    "east": {
+     "texture": "#egg"
+    },
+    "west": {
+     "texture": "#egg"
+    },
+    "up": {
+     "texture": "#egg"
+    },
+    "down": {
+     "texture": "#egg"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    0.5,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#silk"
+    },
+    "south": {
+     "texture": "#silk"
+    },
+    "east": {
+     "texture": "#silk"
+    },
+    "west": {
+     "texture": "#silk"
+    },
+    "up": {
+     "texture": "#silk"
+    },
+    "down": {
+     "texture": "#silk"
+    }
+   }
+  }
+ ]
+}

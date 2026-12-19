@@ -1,0 +1,300 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 6
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyss_shard",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:mana_potion",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:healing_elixir",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:prismatic_core",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:mana_crystal",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:awakening_essence",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_strength",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_swiftness",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_insight",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:amulet_of_vitality",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:antler_charm",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:owl_feather_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ember_tusk_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_saber",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_rod",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_shiv",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_sickle",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_katana",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:aurora_staff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:neon_fang",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:void_reaper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 16
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ascend:chests/geode_heart_core"
+}

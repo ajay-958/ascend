@@ -1,0 +1,66 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ascend:block/neonite"
+      },
+      {
+        "model": "ascend:block/neonite",
+        "y": 90
+      },
+      {
+        "model": "ascend:block/neonite",
+        "y": 180
+      },
+      {
+        "model": "ascend:block/neonite",
+        "y": 270
+      },
+      {
+        "model": "ascend:block/neonite_v1"
+      },
+      {
+        "model": "ascend:block/neonite_v1",
+        "y": 90
+      },
+      {
+        "model": "ascend:block/neonite_v1",
+        "y": 180
+      },
+      {
+        "model": "ascend:block/neonite_v1",
+        "y": 270
+      },
+      {
+        "model": "ascend:block/neonite_v2"
+      },
+      {
+        "model": "ascend:block/neonite_v2",
+        "y": 90
+      },
+      {
+        "model": "ascend:block/neonite_v2",
+        "y": 180
+      },
+      {
+        "model": "ascend:block/neonite_v2",
+        "y": 270
+      },
+      {
+        "model": "ascend:block/neonite_v3"
+      },
+      {
+        "model": "ascend:block/neonite_v3",
+        "y": 90
+      },
+      {
+        "model": "ascend:block/neonite_v3",
+        "y": 180
+      },
+      {
+        "model": "ascend:block/neonite_v3",
+        "y": 270
+      }
+    ]
+  }
+}

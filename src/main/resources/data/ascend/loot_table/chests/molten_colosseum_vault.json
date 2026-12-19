@@ -1,0 +1,310 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 7
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_scrap",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:greater_mana_potion",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:healing_elixir",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:awakening_essence",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:infernal_plate",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:demon_horn",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:demon_ember",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:rhino_hide",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:stalker_fang",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:monarch_sigil",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_katana",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:aurora_staff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:neon_fang",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:void_reaper",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyssal_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:titanshard_claymore",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:herald_staff",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:empress_stinger",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:mycelord_harvester",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:lairforged_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:lairforged_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:lairforged_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:lairforged_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 8
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ascend:chests/molten_colosseum_vault"
+}

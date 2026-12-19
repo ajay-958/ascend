@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "ascend:aether_log"
+    }
+  ],
+  "result": {
+    "id": "ascend:aether_planks",
+    "count": 4
+  }
+}

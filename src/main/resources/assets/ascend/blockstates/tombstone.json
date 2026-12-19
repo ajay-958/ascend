@@ -1,0 +1,14 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/tombstone",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/tombstone",
+    "y": 90
+   }
+  ]
+ }
+}

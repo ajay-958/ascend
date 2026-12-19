@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:skyshard_stone"
+    }
+  },
+  "result": {
+    "id": "ascend:starlit_bricks",
+    "count": 4
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ascend:block/trophy_aurora_wraith",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ascend:block/trophy_aurora_wraith",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ascend:block/trophy_aurora_wraith",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ascend:block/trophy_aurora_wraith",
+      "y": 270
+    }
+  }
+}

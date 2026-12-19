@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "ascend:geode_heart",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 18,
+    "salt": 71036
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/meat_rack",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/meat_rack",
+    "y": 90
+   }
+  ]
+ }
+}

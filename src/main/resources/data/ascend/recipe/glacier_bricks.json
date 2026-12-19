@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:glacial_ice"
+    }
+  },
+  "result": {
+    "id": "ascend:glacier_bricks",
+    "count": 4
+  }
+}

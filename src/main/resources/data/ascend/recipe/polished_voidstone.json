@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:voidstone"
+  },
+  "result": {
+    "id": "ascend:polished_voidstone",
+    "count": 1
+  }
+}

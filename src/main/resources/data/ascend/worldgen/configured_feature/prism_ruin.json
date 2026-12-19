@@ -1,0 +1,28 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:prism_bricks"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ascend:prismstone"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ascend:prism_crystal"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

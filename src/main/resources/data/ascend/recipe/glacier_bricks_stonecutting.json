@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:glacial_ice"
+  },
+  "result": {
+    "id": "ascend:glacier_bricks",
+    "count": 1
+  }
+}

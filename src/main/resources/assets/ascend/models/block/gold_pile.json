@@ -1,0 +1,172 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/gold",
+  "gold": "ascend:block/prop/gold",
+  "ruby": "ascend:block/prop/ruby",
+  "sapphire": "ascend:block/prop/sapphire"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold"
+    },
+    "south": {
+     "texture": "#gold"
+    },
+    "east": {
+     "texture": "#gold"
+    },
+    "west": {
+     "texture": "#gold"
+    },
+    "up": {
+     "texture": "#gold"
+    },
+    "down": {
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    2
+   ],
+   "to": [
+    14,
+    4,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold"
+    },
+    "south": {
+     "texture": "#gold"
+    },
+    "east": {
+     "texture": "#gold"
+    },
+    "west": {
+     "texture": "#gold"
+    },
+    "up": {
+     "texture": "#gold"
+    },
+    "down": {
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    4,
+    4
+   ],
+   "to": [
+    12,
+    6,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold"
+    },
+    "south": {
+     "texture": "#gold"
+    },
+    "east": {
+     "texture": "#gold"
+    },
+    "west": {
+     "texture": "#gold"
+    },
+    "up": {
+     "texture": "#gold"
+    },
+    "down": {
+     "texture": "#gold"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    4,
+    3
+   ],
+   "to": [
+    12,
+    5,
+    5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ruby"
+    },
+    "south": {
+     "texture": "#ruby"
+    },
+    "east": {
+     "texture": "#ruby"
+    },
+    "west": {
+     "texture": "#ruby"
+    },
+    "up": {
+     "texture": "#ruby"
+    },
+    "down": {
+     "texture": "#ruby"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    2,
+    11
+   ],
+   "to": [
+    5,
+    3.5,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sapphire"
+    },
+    "south": {
+     "texture": "#sapphire"
+    },
+    "east": {
+     "texture": "#sapphire"
+    },
+    "west": {
+     "texture": "#sapphire"
+    },
+    "up": {
+     "texture": "#sapphire"
+    },
+    "down": {
+     "texture": "#sapphire"
+    }
+   }
+  }
+ ]
+}

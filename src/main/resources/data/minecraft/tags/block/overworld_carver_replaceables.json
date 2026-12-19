@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:abyssal_stone",
+    "ascend:prismstone",
+    "ascend:voidstone",
+    "ascend:neonite",
+    "ascend:mycelite",
+    "ascend:rimefrost",
+    "ascend:prism_turf",
+    "ascend:neon_moss",
+    "ascend:void_turf",
+    "ascend:monarch_stone",
+    "ascend:cinderstone",
+    "ascend:glacial_ice",
+    "ascend:skyshard_stone",
+    "ascend:ash_turf",
+    "ascend:eclipse_snow",
+    "ascend:nebula_grass",
+    "ascend:rimestone",
+    "ascend:aurora_moss",
+    "ascend:spore_moss",
+    "ascend:lumen_moss",
+    "ascend:brimstone",
+    "ascend:hoarfrost"
+  ]
+}

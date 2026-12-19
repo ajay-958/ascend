@@ -1,0 +1,75 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 1838132,
+    "sky_color": 1838132,
+    "water_color": 6961832,
+    "water_fog_color": 1181220,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "sound": "ascend:music.abyss_calm",
+      "min_delay": 3600,
+      "max_delay": 9600,
+      "replace_current_music": false
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:reverse_portal"
+      },
+      "probability": 0.01
+    },
+    "grass_color": 6961818,
+    "foliage_color": 5909130
+  },
+  "features": [
+    [],
+    [
+      "ascend:rift_pool"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "ascend:ore_abyssal",
+      "ascend:ore_abyssal_large",
+      "ascend:neonite_vein"
+    ],
+    [],
+    [],
+    [
+      "ascend:void_ruin",
+      "ascend:void_spire",
+      "ascend:nullwood_tree",
+      "ascend:void_tendrils",
+      "ascend:rift_blooms",
+      "ascend:seal_stone"
+    ],
+    []
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  }
+}

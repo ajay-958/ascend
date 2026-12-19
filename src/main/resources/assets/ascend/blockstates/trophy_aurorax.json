@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ascend:block/trophy_aurorax",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ascend:block/trophy_aurorax",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ascend:block/trophy_aurorax",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ascend:block/trophy_aurorax",
+      "y": 270
+    }
+  }
+}

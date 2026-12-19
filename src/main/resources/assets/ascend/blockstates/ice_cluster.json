@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/ice_cluster",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/ice_cluster",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/ice_cluster",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/ice_cluster",
+    "y": 270
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.ascend.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"StructureTemplatePoolAccessor",
+		"LivingHurtMixin",
+		"PlayerDifficultyMixin",
+		"AttributeCapMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

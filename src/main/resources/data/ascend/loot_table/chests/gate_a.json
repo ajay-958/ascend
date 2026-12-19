@@ -1,0 +1,263 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 4,
+        "max": 5
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:demon_ember",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:orc_iron",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:monster_core",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:greater_mana_potion",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:healing_elixir",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:fury_elixir",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:xp_scroll",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:dungeon_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:mana_crystal",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 18
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:awakening_essence",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:abyss_shard",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_strength",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_swiftness",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:ring_of_insight",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:amulet_of_vitality",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:archmage_amulet",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_blade",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_staff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_dagger",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_scythe",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_helmet",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_leggings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:hunter_boots",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_saber",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_rod",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_shiv",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_sickle",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_chestplate",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ascend:riftborn_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:air",
+          "weight": 45
+        }
+      ]
+    }
+  ]
+}

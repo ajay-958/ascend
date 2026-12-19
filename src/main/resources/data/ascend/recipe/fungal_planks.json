@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "ascend:glowcap_stem"
+    }
+  ],
+  "result": {
+    "id": "ascend:fungal_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,108 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/bone",
+  "bone": "ascend:block/prop/bone",
+  "skull": "ascend:block/prop/skull",
+  "snow": "ascend:block/prop/snow"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#snow"
+    },
+    "south": {
+     "texture": "#snow"
+    },
+    "east": {
+     "texture": "#snow"
+    },
+    "west": {
+     "texture": "#snow"
+    },
+    "up": {
+     "texture": "#snow"
+    },
+    "down": {
+     "texture": "#snow"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    3
+   ],
+   "to": [
+    12,
+    4,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#snow"
+    },
+    "south": {
+     "texture": "#snow"
+    },
+    "east": {
+     "texture": "#snow"
+    },
+    "west": {
+     "texture": "#snow"
+    },
+    "up": {
+     "texture": "#snow"
+    },
+    "down": {
+     "texture": "#snow"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    2,
+    5
+   ],
+   "to": [
+    14,
+    5,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#skull"
+    },
+    "south": {
+     "texture": "#bone"
+    },
+    "east": {
+     "texture": "#bone"
+    },
+    "west": {
+     "texture": "#bone"
+    },
+    "up": {
+     "texture": "#bone"
+    },
+    "down": {
+     "texture": "#bone"
+    }
+   }
+  }
+ ]
+}

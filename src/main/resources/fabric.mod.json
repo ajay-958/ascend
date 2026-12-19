@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "ascend",
+	"version": "${version}",
+	"name": "Ascend",
+	"description": "Anime-style leveling: levels and ranks, stat points, 4 classes with skills, Gates and dungeons, Job Change trial, daily quests and the Penalty Zone, titles, a rival hunter, elite monsters, a shop, The Abyss dimension and the System Forge, the Monarchs' Domain, custom boss models and anime fight animations.",
+	"authors": [
+		"Ajay"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ascend.Ascend"
+		],
+		"client": [
+			"com.ascend.client.AscendClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		"ascend.mixins.json",
+		{
+			"config": "ascend.client.mixins.json",
+			"environment": "client"
+		}
+	]
+}

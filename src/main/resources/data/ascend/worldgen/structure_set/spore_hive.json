@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "ascend:spore_hive",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 46,
+    "separation": 20,
+    "salt": 71033
+  }
+}

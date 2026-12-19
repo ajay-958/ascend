@@ -1,0 +1,156 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/silk",
+  "silk": "ascend:block/prop/silk"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    5
+   ],
+   "to": [
+    11,
+    13,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#silk"
+    },
+    "south": {
+     "texture": "#silk"
+    },
+    "east": {
+     "texture": "#silk"
+    },
+    "west": {
+     "texture": "#silk"
+    },
+    "up": {
+     "texture": "#silk"
+    },
+    "down": {
+     "texture": "#silk"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    13,
+    6
+   ],
+   "to": [
+    10,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#silk"
+    },
+    "south": {
+     "texture": "#silk"
+    },
+    "east": {
+     "texture": "#silk"
+    },
+    "west": {
+     "texture": "#silk"
+    },
+    "up": {
+     "texture": "#silk"
+    },
+    "down": {
+     "texture": "#silk"
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    4,
+    4.5
+   ],
+   "to": [
+    11.5,
+    5,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#silk"
+    },
+    "south": {
+     "texture": "#silk"
+    },
+    "east": {
+     "texture": "#silk"
+    },
+    "west": {
+     "texture": "#silk"
+    },
+    "up": {
+     "texture": "#silk"
+    },
+    "down": {
+     "texture": "#silk"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8.0,
+     4.5,
+     8.0
+    ],
+    "axis": "y",
+    "angle": 22.5
+   }
+  },
+  {
+   "from": [
+    4.5,
+    9,
+    4.5
+   ],
+   "to": [
+    11.5,
+    10,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#silk"
+    },
+    "south": {
+     "texture": "#silk"
+    },
+    "east": {
+     "texture": "#silk"
+    },
+    "west": {
+     "texture": "#silk"
+    },
+    "up": {
+     "texture": "#silk"
+    },
+    "down": {
+     "texture": "#silk"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8.0,
+     9.5,
+     8.0
+    ],
+    "axis": "y",
+    "angle": -22.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ascend:block/eclipse_snow_top",
+    "side": "ascend:block/eclipse_snow_side",
+    "bottom": "ascend:block/glacial_ice"
+  }
+}

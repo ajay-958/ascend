@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "ascend:block/prismwood_log"
+    },
+    "axis=z": {
+      "model": "ascend:block/prismwood_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "ascend:block/prismwood_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

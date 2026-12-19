@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "ascend:shadow_pine_log"
+    }
+  ],
+  "result": {
+    "id": "ascend:shadow_pine_planks",
+    "count": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "ascend:block/temple_eye"
+    },
+    "lit=true": {
+      "model": "ascend:block/temple_eye_on"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/spike_barricade",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/spike_barricade",
+    "y": 90
+   }
+  ]
+ }
+}

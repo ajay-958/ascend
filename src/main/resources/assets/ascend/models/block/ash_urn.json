@@ -1,0 +1,139 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/gold_trim",
+  "gold_trim": "ascend:block/prop/gold_trim",
+  "stone_dark": "ascend:block/prop/stone_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    5
+   ],
+   "to": [
+    11,
+    8,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    8,
+    6
+   ],
+   "to": [
+    10,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    10,
+    5.5
+   ],
+   "to": [
+    10.5,
+    11,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold_trim"
+    },
+    "south": {
+     "texture": "#gold_trim"
+    },
+    "east": {
+     "texture": "#gold_trim"
+    },
+    "west": {
+     "texture": "#gold_trim"
+    },
+    "up": {
+     "texture": "#gold_trim"
+    },
+    "down": {
+     "texture": "#gold_trim"
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    4,
+    4.5
+   ],
+   "to": [
+    11.5,
+    5,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold_trim"
+    },
+    "south": {
+     "texture": "#gold_trim"
+    },
+    "east": {
+     "texture": "#gold_trim"
+    },
+    "west": {
+     "texture": "#gold_trim"
+    },
+    "up": {
+     "texture": "#gold_trim"
+    },
+    "down": {
+     "texture": "#gold_trim"
+    }
+   }
+  }
+ ]
+}

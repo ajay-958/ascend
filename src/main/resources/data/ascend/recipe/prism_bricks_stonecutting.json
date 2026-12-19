@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:prismstone"
+  },
+  "result": {
+    "id": "ascend:prism_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 2.0,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 3804178,
+    "fog_color": 3804178,
+    "water_color": 9116186,
+    "water_fog_color": 3803144,
+    "grass_color": 9120298,
+    "foliage_color": 6951956,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.03
+    },
+    "music": {
+      "sound": "ascend:music.domain_calm",
+      "min_delay": 3600,
+      "max_delay": 9600,
+      "replace_current_music": false
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "ascend:brimstone_field"
+    ],
+    [
+      "ascend:ember_vents"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_lapis",
+      "minecraft:ore_copper"
+    ],
+    [],
+    [],
+    [
+      "ascend:ribcage",
+      "ascend:crimson_ruin",
+      "ascend:brimstone_boulder",
+      "ascend:charred_tree",
+      "ascend:ashblooms",
+      "ascend:ember_grass"
+    ],
+    []
+  ]
+}

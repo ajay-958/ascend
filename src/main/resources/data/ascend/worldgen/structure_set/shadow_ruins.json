@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "ascend:shadow_ruins",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 7,
+    "salt": 230322
+  }
+}

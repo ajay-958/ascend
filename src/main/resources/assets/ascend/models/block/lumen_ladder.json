@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/ladder",
+  "textures": {
+    "particle": "ascend:block/lumen_ladder",
+    "texture": "ascend:block/lumen_ladder"
+  }
+}

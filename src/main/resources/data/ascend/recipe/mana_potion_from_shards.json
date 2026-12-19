@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "ascend:mana_shard"
+    },
+    {
+      "item": "ascend:mana_shard"
+    },
+    {
+      "item": "ascend:mana_shard"
+    }
+  ],
+  "result": {
+    "id": "ascend:mana_potion",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/egg_cluster",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/egg_cluster",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/egg_cluster",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/egg_cluster",
+    "y": 270
+   }
+  ]
+ }
+}

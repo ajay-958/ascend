@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:fungal_planks",
+    "ascend:nullwood_planks",
+    "ascend:prismwood_planks",
+    "ascend:charred_planks",
+    "ascend:shadow_pine_planks",
+    "ascend:aether_planks"
+  ]
+}

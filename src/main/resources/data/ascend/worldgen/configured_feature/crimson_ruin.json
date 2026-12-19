@@ -1,0 +1,28 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:crimson_bricks"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "ascend:cinderstone"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ascend:charred_planks"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

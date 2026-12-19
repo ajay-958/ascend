@@ -1,0 +1,173 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/bone",
+  "bone": "ascend:block/prop/bone",
+  "drum": "ascend:block/prop/drum",
+  "leather": "ascend:block/prop/leather",
+  "rusty": "ascend:block/prop/rusty"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    11,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#leather"
+    },
+    "south": {
+     "texture": "#leather"
+    },
+    "east": {
+     "texture": "#leather"
+    },
+    "west": {
+     "texture": "#leather"
+    },
+    "up": {
+     "texture": "#leather"
+    },
+    "down": {
+     "texture": "#leather"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    11,
+    2.5
+   ],
+   "to": [
+    13.5,
+    12,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#drum"
+    },
+    "south": {
+     "texture": "#drum"
+    },
+    "east": {
+     "texture": "#drum"
+    },
+    "west": {
+     "texture": "#drum"
+    },
+    "up": {
+     "texture": "#drum"
+    },
+    "down": {
+     "texture": "#drum"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    2,
+    2.5
+   ],
+   "to": [
+    13.5,
+    3,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rusty"
+    },
+    "south": {
+     "texture": "#rusty"
+    },
+    "east": {
+     "texture": "#rusty"
+    },
+    "west": {
+     "texture": "#rusty"
+    },
+    "up": {
+     "texture": "#rusty"
+    },
+    "down": {
+     "texture": "#rusty"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    8,
+    2.5
+   ],
+   "to": [
+    13.5,
+    9,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rusty"
+    },
+    "south": {
+     "texture": "#rusty"
+    },
+    "east": {
+     "texture": "#rusty"
+    },
+    "west": {
+     "texture": "#rusty"
+    },
+    "up": {
+     "texture": "#rusty"
+    },
+    "down": {
+     "texture": "#rusty"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    12,
+    4
+   ],
+   "to": [
+    13,
+    13,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#bone"
+    },
+    "south": {
+     "texture": "#bone"
+    },
+    "east": {
+     "texture": "#bone"
+    },
+    "west": {
+     "texture": "#bone"
+    },
+    "up": {
+     "texture": "#bone"
+    },
+    "down": {
+     "texture": "#bone"
+    }
+   }
+  }
+ ]
+}

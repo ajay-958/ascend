@@ -1,0 +1,133 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/crystal_violet",
+  "crystal_violet": "ascend:block/prop/crystal_violet"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    6
+   ],
+   "to": [
+    10,
+    16,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#crystal_violet"
+    },
+    "south": {
+     "texture": "#crystal_violet"
+    },
+    "east": {
+     "texture": "#crystal_violet"
+    },
+    "west": {
+     "texture": "#crystal_violet"
+    },
+    "up": {
+     "texture": "#crystal_violet"
+    },
+    "down": {
+     "texture": "#crystal_violet"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8.0,
+     8.0,
+     8.0
+    ],
+    "axis": "y",
+    "angle": 45
+   }
+  },
+  {
+   "from": [
+    3,
+    0,
+    4
+   ],
+   "to": [
+    6,
+    9,
+    7
+   ],
+   "faces": {
+    "north": {
+     "texture": "#crystal_violet"
+    },
+    "south": {
+     "texture": "#crystal_violet"
+    },
+    "east": {
+     "texture": "#crystal_violet"
+    },
+    "west": {
+     "texture": "#crystal_violet"
+    },
+    "up": {
+     "texture": "#crystal_violet"
+    },
+    "down": {
+     "texture": "#crystal_violet"
+    }
+   },
+   "rotation": {
+    "origin": [
+     4.5,
+     4.5,
+     5.5
+    ],
+    "axis": "y",
+    "angle": 22.5
+   }
+  },
+  {
+   "from": [
+    10,
+    0,
+    9
+   ],
+   "to": [
+    13,
+    7,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#crystal_violet"
+    },
+    "south": {
+     "texture": "#crystal_violet"
+    },
+    "east": {
+     "texture": "#crystal_violet"
+    },
+    "west": {
+     "texture": "#crystal_violet"
+    },
+    "up": {
+     "texture": "#crystal_violet"
+    },
+    "down": {
+     "texture": "#crystal_violet"
+    }
+   },
+   "rotation": {
+    "origin": [
+     11.5,
+     3.5,
+     10.5
+    ],
+    "axis": "y",
+    "angle": -22.5
+   }
+  }
+ ]
+}

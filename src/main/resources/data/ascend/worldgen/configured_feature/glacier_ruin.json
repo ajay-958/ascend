@@ -1,0 +1,28 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:glacier_bricks"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ascend:ruinstone"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ascend:glacial_ice"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

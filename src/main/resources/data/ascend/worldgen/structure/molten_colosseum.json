@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "ascend:demon_wastes"
+  ],
+  "spawn_overrides": {},
+  "start_pool": "ascend:molten_colosseum",
+  "size": 1,
+  "max_distance_from_center": 80,
+  "use_expansion_hack": false,
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 85
+    },
+    "max_inclusive": {
+      "absolute": 115
+    }
+  }
+}

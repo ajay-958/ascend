@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/rune_altar",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/rune_altar",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/rune_altar",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/rune_altar",
+    "y": 270
+   }
+  ]
+ }
+}

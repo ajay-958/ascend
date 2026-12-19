@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:huge_red_mushroom",
+  "config": {
+    "cap_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "ascend:neon_cap_cyan"
+      }
+    },
+    "stem_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "ascend:glowcap_stem"
+      }
+    },
+    "foliage_radius": 3
+  }
+}

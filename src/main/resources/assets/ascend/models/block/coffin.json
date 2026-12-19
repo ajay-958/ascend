@@ -1,0 +1,140 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/gold_trim",
+  "gold_trim": "ascend:block/prop/gold_trim",
+  "wood_coffin": "ascend:block/prop/wood_coffin",
+  "wood_dark": "ascend:block/prop/wood_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    4
+   ],
+   "to": [
+    15,
+    5,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood_coffin"
+    },
+    "south": {
+     "texture": "#wood_coffin"
+    },
+    "east": {
+     "texture": "#wood_coffin"
+    },
+    "west": {
+     "texture": "#wood_coffin"
+    },
+    "up": {
+     "texture": "#wood_coffin"
+    },
+    "down": {
+     "texture": "#wood_coffin"
+    }
+   }
+  },
+  {
+   "from": [
+    0.5,
+    5,
+    3.5
+   ],
+   "to": [
+    15.5,
+    6,
+    12.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood_dark"
+    },
+    "south": {
+     "texture": "#wood_dark"
+    },
+    "east": {
+     "texture": "#wood_dark"
+    },
+    "west": {
+     "texture": "#wood_dark"
+    },
+    "up": {
+     "texture": "#wood_dark"
+    },
+    "down": {
+     "texture": "#wood_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    6,
+    7.5
+   ],
+   "to": [
+    9,
+    6.5,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold_trim"
+    },
+    "south": {
+     "texture": "#gold_trim"
+    },
+    "east": {
+     "texture": "#gold_trim"
+    },
+    "west": {
+     "texture": "#gold_trim"
+    },
+    "up": {
+     "texture": "#gold_trim"
+    },
+    "down": {
+     "texture": "#gold_trim"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    6,
+    5.5
+   ],
+   "to": [
+    6,
+    6.5,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold_trim"
+    },
+    "south": {
+     "texture": "#gold_trim"
+    },
+    "east": {
+     "texture": "#gold_trim"
+    },
+    "west": {
+     "texture": "#gold_trim"
+    },
+    "up": {
+     "texture": "#gold_trim"
+    },
+    "down": {
+     "texture": "#gold_trim"
+    }
+   }
+  }
+ ]
+}

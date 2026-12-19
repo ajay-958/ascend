@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:neonite"
+    }
+  },
+  "result": {
+    "id": "ascend:neonite_bricks",
+    "count": 4
+  }
+}

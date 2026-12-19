@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ascend:block/trophy_sylvara",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ascend:block/trophy_sylvara",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ascend:block/trophy_sylvara",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ascend:block/trophy_sylvara",
+      "y": 270
+    }
+  }
+}

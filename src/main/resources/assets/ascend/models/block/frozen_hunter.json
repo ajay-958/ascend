@@ -1,0 +1,42 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/ice_figure",
+  "ice_figure": "ascend:block/prop/ice_figure"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    16,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ice_figure"
+    },
+    "south": {
+     "texture": "#ice_figure"
+    },
+    "east": {
+     "texture": "#ice_figure"
+    },
+    "west": {
+     "texture": "#ice_figure"
+    },
+    "up": {
+     "texture": "#ice_figure"
+    },
+    "down": {
+     "texture": "#ice_figure"
+    }
+   }
+  }
+ ]
+}

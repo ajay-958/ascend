@@ -1,0 +1,34 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:void_bricks"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ascend:polished_voidstone"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ascend:voidstone"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ascend:rift_crystal"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

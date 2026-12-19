@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:prismwood_log",
+    "ascend:nullwood_log",
+    "ascend:shadow_pine_log",
+    "ascend:aether_log",
+    "ascend:frostbark_log",
+    "ascend:charred_log"
+  ]
+}

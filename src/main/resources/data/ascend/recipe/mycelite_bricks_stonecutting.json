@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:mycelite"
+  },
+  "result": {
+    "id": "ascend:mycelite_bricks",
+    "count": 1
+  }
+}

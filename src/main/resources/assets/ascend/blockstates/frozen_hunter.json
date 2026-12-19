@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/frozen_hunter",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/frozen_hunter",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/frozen_hunter",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/frozen_hunter",
+    "y": 270
+   }
+  ]
+ }
+}

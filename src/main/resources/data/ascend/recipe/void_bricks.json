@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:voidstone"
+    }
+  },
+  "result": {
+    "id": "ascend:void_bricks",
+    "count": 4
+  }
+}

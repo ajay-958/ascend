@@ -1,0 +1,172 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/bone",
+  "bone": "ascend:block/prop/bone",
+  "skull": "ascend:block/prop/skull",
+  "stone_dark": "ascend:block/prop/stone_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    6,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#skull"
+    },
+    "south": {
+     "texture": "#bone"
+    },
+    "east": {
+     "texture": "#bone"
+    },
+    "west": {
+     "texture": "#bone"
+    },
+    "up": {
+     "texture": "#bone"
+    },
+    "down": {
+     "texture": "#bone"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    4,
+    7
+   ],
+   "to": [
+    4,
+    6,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    4,
+    7
+   ],
+   "to": [
+    15,
+    6,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    6,
+    7
+   ],
+   "to": [
+    2,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    6,
+    7
+   ],
+   "to": [
+    16,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  }
+ ]
+}

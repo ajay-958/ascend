@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "ascend:rift_crystal"
+  },
+  "result": {
+    "id": "ascend:voidglass"
+  },
+  "experience": 0.1,
+  "cookingtime": 200
+}

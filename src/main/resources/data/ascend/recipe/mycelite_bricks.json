@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:mycelite"
+    }
+  },
+  "result": {
+    "id": "ascend:mycelite_bricks",
+    "count": 4
+  }
+}

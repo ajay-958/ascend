@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ascend:block/void_turf_top",
+    "side": "ascend:block/void_turf_side",
+    "bottom": "ascend:block/voidstone"
+  }
+}

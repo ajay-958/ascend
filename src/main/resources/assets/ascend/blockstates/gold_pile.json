@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/gold_pile",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/gold_pile",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/gold_pile",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/gold_pile",
+    "y": 270
+   }
+  ]
+ }
+}

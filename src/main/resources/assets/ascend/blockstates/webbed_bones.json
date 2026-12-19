@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/webbed_bones",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/webbed_bones",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/webbed_bones",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/webbed_bones",
+    "y": 270
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:abyssal_stone",
+    "ascend:monarch_stone",
+    "ascend:rimestone",
+    "ascend:brimstone",
+    "ascend:prismstone",
+    "ascend:voidstone",
+    "ascend:cinderstone",
+    "ascend:glacial_ice",
+    "ascend:skyshard_stone",
+    "ascend:neonite"
+  ]
+}

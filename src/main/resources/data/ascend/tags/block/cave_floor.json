@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:neonite",
+    "ascend:abyssal_stone",
+    "minecraft:stone",
+    "minecraft:deepslate"
+  ]
+}

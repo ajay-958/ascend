@@ -1,0 +1,28 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:rime_bricks"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "ascend:rimestone"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "ascend:frostglass"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

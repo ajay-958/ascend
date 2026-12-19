@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:skyshard_stone"
+  },
+  "result": {
+    "id": "ascend:starlit_bricks",
+    "count": 1
+  }
+}

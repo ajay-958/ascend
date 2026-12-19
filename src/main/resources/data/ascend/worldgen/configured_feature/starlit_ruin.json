@@ -1,0 +1,28 @@
+{
+  "type": "ascend:ruin",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "ascend:starlit_bricks"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "ascend:skyshard_stone"
+          },
+          "weight": 1
+        },
+        {
+          "data": {
+            "Name": "ascend:astral_crystal"
+          },
+          "weight": 1
+        }
+      ]
+    }
+  }
+}

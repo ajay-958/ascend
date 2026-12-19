@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "ascend:prismwood_log"
+    }
+  ],
+  "result": {
+    "id": "ascend:prismwood_planks",
+    "count": 4
+  }
+}

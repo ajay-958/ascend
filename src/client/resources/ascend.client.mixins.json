@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.ascend.client.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HumanoidModelMixin",
+		"LivingEntityRendererMixin",
+		"GuiMixin",
+		"BossBarMixin",
+		"ContainerTextMixin",
+		"RedMoonSkyMixin",
+		"RedMoonLevelMixin",
+		"RedMoonFogMixin",
+		"MusicManagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

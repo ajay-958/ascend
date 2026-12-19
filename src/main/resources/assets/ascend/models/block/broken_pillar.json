@@ -1,0 +1,106 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/sandstone",
+  "sandstone": "ascend:block/prop/sandstone"
+ },
+ "elements": [
+  {
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    2,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sandstone"
+    },
+    "south": {
+     "texture": "#sandstone"
+    },
+    "east": {
+     "texture": "#sandstone"
+    },
+    "west": {
+     "texture": "#sandstone"
+    },
+    "up": {
+     "texture": "#sandstone"
+    },
+    "down": {
+     "texture": "#sandstone"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    2,
+    4
+   ],
+   "to": [
+    12,
+    10,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sandstone"
+    },
+    "south": {
+     "texture": "#sandstone"
+    },
+    "east": {
+     "texture": "#sandstone"
+    },
+    "west": {
+     "texture": "#sandstone"
+    },
+    "up": {
+     "texture": "#sandstone"
+    },
+    "down": {
+     "texture": "#sandstone"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    10,
+    4
+   ],
+   "to": [
+    11,
+    12,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sandstone"
+    },
+    "south": {
+     "texture": "#sandstone"
+    },
+    "east": {
+     "texture": "#sandstone"
+    },
+    "west": {
+     "texture": "#sandstone"
+    },
+    "up": {
+     "texture": "#sandstone"
+    },
+    "down": {
+     "texture": "#sandstone"
+    }
+   }
+  }
+ ]
+}

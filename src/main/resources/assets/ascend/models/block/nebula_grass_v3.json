@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ascend:block/nebula_grass_top_v3",
+    "side": "ascend:block/nebula_grass_side_v3",
+    "bottom": "ascend:block/skyshard_stone_v3"
+  }
+}

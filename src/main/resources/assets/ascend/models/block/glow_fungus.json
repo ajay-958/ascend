@@ -1,0 +1,203 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/fungus",
+  "fungus": "ascend:block/prop/fungus",
+  "wax": "ascend:block/prop/wax"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    0,
+    7
+   ],
+   "to": [
+    9,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wax"
+    },
+    "south": {
+     "texture": "#wax"
+    },
+    "east": {
+     "texture": "#wax"
+    },
+    "west": {
+     "texture": "#wax"
+    },
+    "up": {
+     "texture": "#wax"
+    },
+    "down": {
+     "texture": "#wax"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    9,
+    4
+   ],
+   "to": [
+    12,
+    12,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fungus"
+    },
+    "south": {
+     "texture": "#fungus"
+    },
+    "east": {
+     "texture": "#fungus"
+    },
+    "west": {
+     "texture": "#fungus"
+    },
+    "up": {
+     "texture": "#fungus"
+    },
+    "down": {
+     "texture": "#fungus"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    3
+   ],
+   "to": [
+    3,
+    5,
+    4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wax"
+    },
+    "south": {
+     "texture": "#wax"
+    },
+    "east": {
+     "texture": "#wax"
+    },
+    "west": {
+     "texture": "#wax"
+    },
+    "up": {
+     "texture": "#wax"
+    },
+    "down": {
+     "texture": "#wax"
+    }
+   }
+  },
+  {
+   "from": [
+    0.5,
+    5,
+    1.5
+   ],
+   "to": [
+    4.5,
+    7,
+    5.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fungus"
+    },
+    "south": {
+     "texture": "#fungus"
+    },
+    "east": {
+     "texture": "#fungus"
+    },
+    "west": {
+     "texture": "#fungus"
+    },
+    "up": {
+     "texture": "#fungus"
+    },
+    "down": {
+     "texture": "#fungus"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    0,
+    11
+   ],
+   "to": [
+    13,
+    6,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wax"
+    },
+    "south": {
+     "texture": "#wax"
+    },
+    "east": {
+     "texture": "#wax"
+    },
+    "west": {
+     "texture": "#wax"
+    },
+    "up": {
+     "texture": "#wax"
+    },
+    "down": {
+     "texture": "#wax"
+    }
+   }
+  },
+  {
+   "from": [
+    10.5,
+    6,
+    9.5
+   ],
+   "to": [
+    14.5,
+    8,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fungus"
+    },
+    "south": {
+     "texture": "#fungus"
+    },
+    "east": {
+     "texture": "#fungus"
+    },
+    "west": {
+     "texture": "#fungus"
+    },
+    "up": {
+     "texture": "#fungus"
+    },
+    "down": {
+     "texture": "#fungus"
+    }
+   }
+  }
+ ]
+}

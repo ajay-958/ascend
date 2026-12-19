@@ -1,0 +1,107 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/crystal_rose",
+  "crystal_rose": "ascend:block/prop/crystal_rose",
+  "stone_dark": "ascend:block/prop/stone_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    8,
+    14
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    2,
+    1.8
+   ],
+   "to": [
+    12,
+    8,
+    2.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#crystal_rose"
+    },
+    "south": {
+     "texture": "#crystal_rose"
+    },
+    "east": {
+     "texture": "#crystal_rose"
+    },
+    "west": {
+     "texture": "#crystal_rose"
+    },
+    "up": {
+     "texture": "#crystal_rose"
+    },
+    "down": {
+     "texture": "#crystal_rose"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    8,
+    4
+   ],
+   "to": [
+    12,
+    10,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#crystal_rose"
+    },
+    "south": {
+     "texture": "#crystal_rose"
+    },
+    "east": {
+     "texture": "#crystal_rose"
+    },
+    "west": {
+     "texture": "#crystal_rose"
+    },
+    "up": {
+     "texture": "#crystal_rose"
+    },
+    "down": {
+     "texture": "#crystal_rose"
+    }
+   }
+  }
+ ]
+}

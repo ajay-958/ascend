@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "": [
+   {
+    "model": "ascend:block/ash_urn",
+    "y": 0
+   },
+   {
+    "model": "ascend:block/ash_urn",
+    "y": 90
+   },
+   {
+    "model": "ascend:block/ash_urn",
+    "y": 180
+   },
+   {
+    "model": "ascend:block/ash_urn",
+    "y": 270
+   }
+  ]
+ }
+}

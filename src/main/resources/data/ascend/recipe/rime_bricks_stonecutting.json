@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:rimestone"
+  },
+  "result": {
+    "id": "ascend:rime_bricks",
+    "count": 1
+  }
+}

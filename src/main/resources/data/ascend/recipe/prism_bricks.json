@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "ascend:prismstone"
+    }
+  },
+  "result": {
+    "id": "ascend:prism_bricks",
+    "count": 4
+  }
+}

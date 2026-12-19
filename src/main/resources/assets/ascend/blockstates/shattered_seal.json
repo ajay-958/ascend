@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ascend:block/shattered_seal"
+    }
+  }
+}

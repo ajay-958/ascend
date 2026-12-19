@@ -1,0 +1,140 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/hell_rune",
+  "hell_rune": "ascend:block/prop/hell_rune",
+  "ruby": "ascend:block/prop/ruby",
+  "stone_dark": "ascend:block/prop/stone_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    4
+   ],
+   "to": [
+    14,
+    2,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    2,
+    5
+   ],
+   "to": [
+    13,
+    8,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#hell_rune"
+    },
+    "south": {
+     "texture": "#hell_rune"
+    },
+    "east": {
+     "texture": "#hell_rune"
+    },
+    "west": {
+     "texture": "#hell_rune"
+    },
+    "up": {
+     "texture": "#hell_rune"
+    },
+    "down": {
+     "texture": "#hell_rune"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    8,
+    3
+   ],
+   "to": [
+    15,
+    10,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#stone_dark"
+    },
+    "south": {
+     "texture": "#stone_dark"
+    },
+    "east": {
+     "texture": "#stone_dark"
+    },
+    "west": {
+     "texture": "#stone_dark"
+    },
+    "up": {
+     "texture": "#stone_dark"
+    },
+    "down": {
+     "texture": "#stone_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    10,
+    7
+   ],
+   "to": [
+    9,
+    11,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#ruby"
+    },
+    "south": {
+     "texture": "#ruby"
+    },
+    "east": {
+     "texture": "#ruby"
+    },
+    "west": {
+     "texture": "#ruby"
+    },
+    "up": {
+     "texture": "#ruby"
+    },
+    "down": {
+     "texture": "#ruby"
+    }
+   }
+  }
+ ]
+}

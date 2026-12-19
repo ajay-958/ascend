@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:prism_turf",
+    "ascend:rimefrost",
+    "ascend:aurora_moss",
+    "ascend:neon_moss",
+    "ascend:spore_moss",
+    "ascend:mycelite",
+    "ascend:void_turf",
+    "ascend:lumen_moss",
+    "ascend:ash_turf",
+    "ascend:eclipse_snow",
+    "ascend:hoarfrost",
+    "ascend:nebula_grass"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "ascend:voidstone"
+  },
+  "result": {
+    "id": "ascend:void_bricks",
+    "count": 1
+  }
+}

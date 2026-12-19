@@ -1,0 +1,172 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/gold",
+  "gold": "ascend:block/prop/gold",
+  "leather": "ascend:block/prop/leather",
+  "sack": "ascend:block/prop/sack"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    3
+   ],
+   "to": [
+    9,
+    7,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sack"
+    },
+    "south": {
+     "texture": "#sack"
+    },
+    "east": {
+     "texture": "#sack"
+    },
+    "west": {
+     "texture": "#sack"
+    },
+    "up": {
+     "texture": "#sack"
+    },
+    "down": {
+     "texture": "#sack"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    7,
+    5
+   ],
+   "to": [
+    7,
+    8.5,
+    8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#leather"
+    },
+    "south": {
+     "texture": "#leather"
+    },
+    "east": {
+     "texture": "#leather"
+    },
+    "west": {
+     "texture": "#leather"
+    },
+    "up": {
+     "texture": "#leather"
+    },
+    "down": {
+     "texture": "#leather"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    0,
+    6
+   ],
+   "to": [
+    14,
+    6,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sack"
+    },
+    "south": {
+     "texture": "#sack"
+    },
+    "east": {
+     "texture": "#sack"
+    },
+    "west": {
+     "texture": "#sack"
+    },
+    "up": {
+     "texture": "#sack"
+    },
+    "down": {
+     "texture": "#sack"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    6,
+    8
+   ],
+   "to": [
+    12,
+    7,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#leather"
+    },
+    "south": {
+     "texture": "#leather"
+    },
+    "east": {
+     "texture": "#leather"
+    },
+    "west": {
+     "texture": "#leather"
+    },
+    "up": {
+     "texture": "#leather"
+    },
+    "down": {
+     "texture": "#leather"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    0,
+    10
+   ],
+   "to": [
+    8,
+    2,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#gold"
+    },
+    "south": {
+     "texture": "#gold"
+    },
+    "east": {
+     "texture": "#gold"
+    },
+    "west": {
+     "texture": "#gold"
+    },
+    "up": {
+     "texture": "#gold"
+    },
+    "down": {
+     "texture": "#gold"
+    }
+   }
+  }
+ ]
+}

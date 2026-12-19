@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ascend:aurora_leaves",
+    "ascend:prism_leaves",
+    "ascend:nullwood_leaves",
+    "ascend:shadow_pine_needles",
+    "ascend:aether_leaves"
+  ]
+}

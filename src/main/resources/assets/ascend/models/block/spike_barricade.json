@@ -1,0 +1,198 @@
+{
+ "parent": "block/block",
+ "ambientocclusion": false,
+ "textures": {
+  "particle": "ascend:block/prop/wood",
+  "wood": "ascend:block/prop/wood",
+  "wood_dark": "ascend:block/prop/wood_dark"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    2,
+    7
+   ],
+   "to": [
+    16,
+    4,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood_dark"
+    },
+    "south": {
+     "texture": "#wood_dark"
+    },
+    "east": {
+     "texture": "#wood_dark"
+    },
+    "west": {
+     "texture": "#wood_dark"
+    },
+    "up": {
+     "texture": "#wood_dark"
+    },
+    "down": {
+     "texture": "#wood_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7,
+    7
+   ],
+   "to": [
+    16,
+    9,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood_dark"
+    },
+    "south": {
+     "texture": "#wood_dark"
+    },
+    "east": {
+     "texture": "#wood_dark"
+    },
+    "west": {
+     "texture": "#wood_dark"
+    },
+    "up": {
+     "texture": "#wood_dark"
+    },
+    "down": {
+     "texture": "#wood_dark"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    7
+   ],
+   "to": [
+    4,
+    12,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood"
+    },
+    "south": {
+     "texture": "#wood"
+    },
+    "east": {
+     "texture": "#wood"
+    },
+    "west": {
+     "texture": "#wood"
+    },
+    "up": {
+     "texture": "#wood"
+    },
+    "down": {
+     "texture": "#wood"
+    }
+   },
+   "rotation": {
+    "origin": [
+     3,
+     6,
+     8
+    ],
+    "axis": "x",
+    "angle": 22.5
+   }
+  },
+  {
+   "from": [
+    12,
+    0,
+    7
+   ],
+   "to": [
+    14,
+    12,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood"
+    },
+    "south": {
+     "texture": "#wood"
+    },
+    "east": {
+     "texture": "#wood"
+    },
+    "west": {
+     "texture": "#wood"
+    },
+    "up": {
+     "texture": "#wood"
+    },
+    "down": {
+     "texture": "#wood"
+    }
+   },
+   "rotation": {
+    "origin": [
+     13,
+     6,
+     8
+    ],
+    "axis": "x",
+    "angle": -22.5
+   }
+  },
+  {
+   "from": [
+    7,
+    0,
+    7
+   ],
+   "to": [
+    9,
+    12,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood"
+    },
+    "south": {
+     "texture": "#wood"
+    },
+    "east": {
+     "texture": "#wood"
+    },
+    "west": {
+     "texture": "#wood"
+    },
+    "up": {
+     "texture": "#wood"
+    },
+    "down": {
+     "texture": "#wood"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     6,
+     8
+    ],
+    "axis": "x",
+    "angle": 22.5
+   }
+  }
+ ]
+}

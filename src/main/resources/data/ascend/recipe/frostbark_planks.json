@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "ascend:frostbark_log"
+    }
+  ],
+  "result": {
+    "id": "ascend:frostbark_planks",
+    "count": 4
+  }
+}

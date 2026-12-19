@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": "#ascend:has_outer_end_sites",
+  "spawn_overrides": {},
+  "start_pool": "ascend:shadow_ruins",
+  "size": 1,
+  "max_distance_from_center": 40,
+  "use_expansion_hack": false,
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "absolute": 55
+  }
+}
