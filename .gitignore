@@ -38,4 +38,6 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+
+# windows download marks (WSL)
 *:Zone.Identifier
